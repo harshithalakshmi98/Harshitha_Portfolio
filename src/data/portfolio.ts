@@ -169,7 +169,7 @@ export const education = [
   },
   {
     degree: "Bachelor of Technology · Computer Science & Engineering",
-    detail: "2019",
+    detail: "2015 – 2019",
     school: "Gandhi Institute of Technology and Management (GITAM)",
     location: "Visakhapatnam",
     coursework: null as string | null,
