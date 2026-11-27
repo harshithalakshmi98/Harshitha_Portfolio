@@ -53,12 +53,31 @@ export function ProjectsSection() {
                           </li>
                         ))}
                       </ul>
+                      {"metrics" in project ? (
+                        <dl className="mt-4 grid grid-cols-2 gap-2">
+                          {project.metrics.map((metric) => (
+                            <div
+                              key={metric.label}
+                              className="rounded-2xl border border-[var(--accent)]/25 bg-[var(--accent)]/[0.07] px-3 py-2.5"
+                            >
+                              <dt className="sr-only">{metric.label}</dt>
+                              <dd className="font-[family-name:var(--font-display)] text-xl font-semibold text-[var(--accent)] sm:text-2xl">
+                                {metric.value}
+                              </dd>
+                              <dd className="mt-0.5 text-xs text-zinc-400">
+                                {metric.label}
+                              </dd>
+                            </div>
+                          ))}
+                        </dl>
+                      ) : null}
                       <p className="mt-3 flex-1 text-sm leading-relaxed text-zinc-400">
                         {highlightKeywords(
                           project.description,
                           project.keywords,
                         )}
                       </p>
+                      {project.githubUrl ? (
                       <a
                         href={project.githubUrl}
                         target="_blank"
@@ -70,6 +89,7 @@ export function ProjectsSection() {
                           ↗
                         </span>
                       </a>
+                      ) : null}
                       <span
                         className="mt-4 inline-block h-0.5 w-8 rounded-full bg-[var(--accent)]/60 transition group-hover:w-12"
                         aria-hidden

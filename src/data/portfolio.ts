@@ -1,24 +1,28 @@
 export const person = {
   name: "Pedakamsetti Harshitha Lakshmi",
   title: "AI Engineer",
+  tagline: "AI Solution Engineer at Louis Charles International · LLMs, RAG & AI Agents",
   location: "Dubai, UAE",
   email: "harshitha.lakshmi98@gmail.com",
   phone: "+971 5858539609",
   linkedin: "https://www.linkedin.com/in/harshitha-lakshmi-pedakamsetti-136511139/",
+  github: "https://github.com/harshithalakshmi98",
+  /** Path under `public/` */
+  resume: "/Harshitha_Lakshmi_Resume.pdf",
   /** Path under `public/` */
   profileImage: "/images/profile.jpeg",
 } as const;
 
 export const summary =
-  "MSc Artificial Intelligence student and aspiring AI Engineer with hands-on experience building NLP, computer vision, and neural network systems in Python and PyTorch. Six years at TCS applying SQL-driven analytics, root cause analysis, and performance dashboards that cut repeat incidents by 30%. Skilled in ML pipelines, transformer fine-tuning, and prompt engineering for LLM-based workflows. Eager to deploy data-driven AI solutions with measurable impact.";
+  "AI Solution Engineer building production LLM, RAG and AI-agent systems at Louis Charles International: RAG-powered WhatsApp assistants, AI voice agents, and workflow automation (n8n, Zapier, GoHighLevel) on GPT and Claude. Six years at TCS applying SQL-driven analytics, root cause analysis and performance dashboards that cut repeat incidents by 30%. MSc in Artificial Intelligence, Heriot-Watt University Dubai (Nov 2026). Based in Dubai.";
 
 export const appliedAiNote =
   "Applied prompt-engineering workflows with ManyChat and AI content tools to optimize social media messaging, testing prompt variations to improve audience reach and engagement.";
 
 export const navItems = [
   { id: "about", label: "About" },
-  { id: "skills", label: "Skills" },
   { id: "experience", label: "Experience" },
+  { id: "skills", label: "Skills" },
   { id: "education", label: "Education" },
   { id: "projects", label: "Projects" },
   { id: "certifications", label: "Certifications" },
@@ -28,27 +32,59 @@ export const navItems = [
 
 export const skillGroups = [
   {
+    title: "Generative AI & LLMs",
+    items: [
+      "OpenAI GPT-4 / GPT-4o",
+      "Claude API",
+      "Prompt Engineering",
+      "Tool Calling",
+      "LangChain",
+      "Vercel AI SDK",
+      "Hugging Face Transformers",
+    ],
+  },
+  {
+    title: "RAG & AI Agents",
+    items: [
+      "RAG Pipelines",
+      "Embeddings",
+      "Semantic Search",
+      "pgvector",
+      "MCP (Model Context Protocol)",
+      "Agent Orchestration",
+    ],
+  },
+  {
+    title: "Voice & Messaging AI",
+    items: ["Telnyx", "Whisper", "ElevenLabs", "WhatsApp Business API"],
+  },
+  {
+    title: "Integrations & Automation",
+    items: ["REST APIs", "Webhooks", "n8n", "Zapier", "GoHighLevel", "FastAPI"],
+  },
+  {
     title: "AI & Machine Learning",
     items: [
       "Python",
       "PyTorch",
       "scikit-learn",
-      "Hugging Face Transformers",
+      "XGBoost",
       "NLP & Computer Vision",
       "Pandas",
       "NumPy",
       "Jupyter",
-      "Prompt Engineering",
     ],
   },
   {
     title: "Languages & Frameworks",
-    items: ["TypeScript", "React", "Next.js", "Java", "SQL"],
+    items: ["Python", "TypeScript", "React", "Next.js", "Laravel", "Java", "SQL"],
   },
   {
     title: "Data & Cloud",
     items: [
+      "PostgreSQL (pgvector)",
       "MySQL",
+      "SQLite",
       "Google Cloud",
       "GitHub Actions",
       "Data Analysis & Visualization",
@@ -58,9 +94,40 @@ export const skillGroups = [
     title: "Engineering Practices",
     items: ["Git", "JUnit", "Root Cause Analysis", "Dashboarding", "Figma"],
   },
+  {
+    title: "IT Operations",
+    items: ["ITIL Framework (Service Delivery & Operations)"],
+  },
 ] as const;
 
 export const experience = [
+  {
+    role: "AI Solution Engineer",
+    company: "Louis Charles International",
+    location: "Dubai, UAE",
+    period: "Jul 2026 – Present",
+    highlightKeywords: [
+      "RAG-powered WhatsApp assistants",
+      "60%",
+      "AI voice agent",
+      "workflow automations",
+      "Zendesk-style support desk",
+      "UK GDPR",
+      "Playwright",
+      "multi-tenant CRM",
+      "devOSX",
+      "Claude API",
+      "MCP",
+    ],
+    highlights: [
+      "Built RAG-powered WhatsApp assistants on the WhatsApp Business API (GPT, pgvector, n8n) that retrieve product knowledge to qualify and route leads, cutting first-response time by 60%.",
+      "Shipped a production AI voice agent (GPT-4, Whisper, ElevenLabs, LangChain, FastAPI) that answers from a business knowledge base and writes structured call summaries.",
+      "Built workflow automations with GoHighLevel, Zapier and n8n connecting CRM, voice calling and WhatsApp messaging.",
+      "Co-built a Zendesk-style support desk inside a multi-tenant SaaS platform in about a week (two engineers, 16 builds) on Laravel, React/TypeScript and PostgreSQL. Owned the ticket data model, permission-based visibility, encrypted messaging, deduplicated in-app and email notifications, UK GDPR retention with subject-access safeguards, and the Playwright end-to-end tests.",
+      "Contributed to a multi-tenant CRM with a unified inbox (email, SMS, WhatsApp), browser calling and AI call transcripts (Laravel, React, pgvector).",
+      "Built devOSX, an internal agentic coding assistant on the Claude API; contributed to an AI project-management platform (Next.js, Vercel AI SDK, MCP) with CI quality gates.",
+    ],
+  },
   {
     role: "Major Incident Manager",
     company: "Tata Consultancy Services (TCS)",
@@ -92,11 +159,13 @@ export const experience = [
 export const education = [
   {
     degree: "MSc Artificial Intelligence",
-    detail: "Full time · Expected Sept 2026",
+    detail: "Nov 2026",
     school: "Heriot-Watt University",
     location: "Dubai, United Arab Emirates",
     coursework:
       "Machine Learning, Deep Learning, Computer Vision, NLP, Intelligent Agents",
+    dissertation:
+      "Intelligent Model for Cyberbullying Detection and Intervention (TF-IDF, XGBoost, relational features) shipped with a FastAPI moderator dashboard; 0.980 F1 on 15.5k messages.",
   },
   {
     degree: "Bachelor of Technology · Computer Science & Engineering",
@@ -104,6 +173,7 @@ export const education = [
     school: "Gandhi Institute of Technology and Management (GITAM)",
     location: "Visakhapatnam",
     coursework: null as string | null,
+    dissertation: null as string | null,
   },
 ] as const;
 
@@ -117,7 +187,30 @@ export type ProjectCategory = (typeof projectCategories)[number];
 
 export const projects = [
   {
-    name: "Google Maps Review Rating Classification — Applied Text Analytics (F21AA)",
+    name: "Intelligent Model for Cyberbullying Detection and Intervention — MSc Dissertation (F21MP)",
+    category: "AI & Machine Learning" as ProjectCategory,
+    description:
+      "Designed a cyberbullying detector that combines message text with relational (peerness) and behavioural (repetition) signals, using TF-IDF + XGBoost with pair-aware splits to prevent leakage and class-weighted training under severe imbalance (0.81% positive). Ablation across models A1–A4 isolated each signal's contribution; leakage-aware validation on Twitter/YouTube and benchmarks on Davidson hate speech and OLID tested generalisation. Shipped a FastAPI moderator dashboard with a three-tier review queue and audit log — human-in-the-loop, no automated sanctions.",
+    metrics: [
+      { value: "0.980", label: "F1 (full model)" },
+      { value: "1.000", label: "Recall · 25/25 caught" },
+      { value: "+0.645", label: "F1 from peerness" },
+      { value: "~0.64", label: "F1 after domain adaptation" },
+    ],
+    githubUrl:
+      "https://github.com/harshithalakshmi98/Intelligent_Model_for_Cyberbullying_Detection_and_Intervention" as string | null,
+    keywords: [
+      "relational (peerness)",
+      "behavioural (repetition)",
+      "pair-aware",
+      "Ablation",
+      "moderator dashboard",
+      "human-in-the-loop",
+    ],
+    tech: ["Python", "XGBoost", "TF-IDF", "scikit-learn", "FastAPI", "SQLite"],
+  },
+  {
+    name: "Google Maps Review Rating Classification — Applied Text Analytics (F21AA) · Group Project",
     category: "AI & Machine Learning" as ProjectCategory,
     description:
       "Built a multi-class NLP system to predict 1–5 star ratings from Google Maps review text. Benchmarked text preprocessing pipelines, TF-IDF features, classical models, BiLSTM sequence models, and fine-tuned transformers (DistilBERT, RoBERTa) with stratified cross-validation, topic modelling, and Kaggle ensemble submissions.",

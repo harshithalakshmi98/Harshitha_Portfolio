@@ -22,8 +22,8 @@ export default function Home() {
       <main id="main-content">
         <HeroSection />
         <SummarySection />
-        <SkillsSection />
         <ExperienceSection />
+        <SkillsSection />
         <EducationSection />
         <ProjectsSection />
         <CertificationsSection />

@@ -39,6 +39,9 @@ export function HeroSection() {
           <p className="mt-4 max-w-2xl text-lg text-zinc-300 sm:text-xl md:text-2xl">
             {person.title}
           </p>
+          <p className="mt-2 max-w-2xl text-sm text-zinc-400 sm:text-base">
+            {person.tagline}
+          </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
             <a
               href={`mailto:${person.email}`}
@@ -53,6 +56,21 @@ export function HeroSection() {
               className="inline-flex min-h-[48px] items-center justify-center rounded-2xl border border-white/15 bg-white/5 px-6 text-sm font-semibold text-white transition hover:bg-white/10 sm:text-base"
             >
               LinkedIn
+            </a>
+            <a
+              href={person.github}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex min-h-[48px] items-center justify-center rounded-2xl border border-white/15 bg-white/5 px-6 text-sm font-semibold text-white transition hover:bg-white/10 sm:text-base"
+            >
+              GitHub
+            </a>
+            <a
+              href={person.resume}
+              download
+              className="inline-flex min-h-[48px] items-center justify-center rounded-2xl border border-[var(--accent)]/40 bg-[var(--accent)]/10 px-6 text-sm font-semibold text-[var(--accent)] transition hover:bg-[var(--accent)]/20 sm:text-base"
+            >
+              Download resume
             </a>
           </div>
         </div>

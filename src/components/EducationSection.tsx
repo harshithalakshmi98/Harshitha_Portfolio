@@ -36,6 +36,14 @@ export function EducationSection() {
                   {entry.coursework}
                 </p>
               ) : null}
+              {entry.dissertation ? (
+                <p className="mt-3 text-sm leading-relaxed text-zinc-400">
+                  <span className="font-medium text-zinc-300">
+                    Dissertation:{" "}
+                  </span>
+                  {entry.dissertation}
+                </p>
+              ) : null}
             </li>
           ))}
         </ul>
