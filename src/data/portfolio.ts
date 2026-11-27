@@ -5,7 +5,7 @@ export const person = {
   location: "Dubai, UAE",
   email: "harshitha.lakshmi98@gmail.com",
   phone: "+971 5858539609",
-  linkedin: "https://www.linkedin.com/in/harshitha-lakshmi-pedakamsetti-136511139/",
+  linkedin: "https://www.linkedin.com/in/harshitha-pedakamsetti/",
   github: "https://github.com/harshithalakshmi98",
   /** Path under `public/` */
   resume: "/Harshitha_Lakshmi_Resume.pdf",
